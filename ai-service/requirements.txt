@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+torch
+torchvision
+torchaudio
+git+https://github.com/openai/CLIP.git
+requests
+Pillow
+numpy
+scikit-learn
